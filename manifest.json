@@ -1,0 +1,17 @@
+{
+    "manifest_version": 3,
+    "name": "Zomato Analytics Extension",
+    "version": "1.0.0",
+    "description": "Spending insights, budget management, and AI recommendations for Zomato.",
+    "permissions": [
+        "storage",
+        "activeTab",
+        "scripting"
+    ],
+    "host_permissions": [
+        "https://*.zomato.com/*"
+    ],
+    "action": {
+        "default_popup": "index.html"
+    }
+}
